@@ -1,19 +1,19 @@
-# Lista de Atividades de Negócios
-
-# Cliente
-- Acessa a plataforma do ESC-GAMES e realiza seu cadastro, informando primeiramente se o usuário deseja ser treinador ou aluno. Assim, informando seus dados pessoais e detalhes de contato;
-- Acessa uma aba específica, onde mostram anúncios de interesses para cada jogo, tais anúncios criados apenas por treinadores;
-- Encontra um treinador, ambas as partes entram em um chat de comunicação, para organizar os horários de treinos e negociar o valor das aulas;
-- Escolhe as formas de pagamento que são gerenciadas pela própria plataforma do ESC-GAMES;
-- Pode solicitar alterações de pagamento ou cancelamento, se for necessário;
-- Atualiza as informações do perfil, caso haja necessidade;
-- Avalia os treinadores e seus métodos de aulas, assim como os treinadores avaliam seus alunos na plataforma.
-
 # ESC-GAMES
-- Guarda os dados de seus clientes após o cadastro, classificando entre treinadores e alunos;
-- Mantém atualizado a aba de anúncios, com os anúncios mais recentes;
-- Disponibiliza o chat de comunicação entre ambas as partes;
-- Fornece a plataforma de pagamento, evitando possíveis golpes de ambas as partes;
-- Possibilita cancelar ou alterar os dados de pagamento;
-- Mantém atualizado os perfis;
-- Cede a possibilidade de avaliação de treinadores e alunos.
+
+![image](https://github.com/RoCanavesso/ESC-GAMES/assets/99855775/c4251e1a-fad6-428e-b38d-ffb9ecb0cb3c)
+
+1 - O que é o ESC GAMES?
+
+Hoje em dia, alguns jogos eletrônicos possuem modos competitivos que, com bons jogadores, abrem portas para serem grandes profissionais mundialmente, participando de competições e campeonatos ao redor do mundo. Porém, são poucos os casos onde jogadores conseguem entrar no mundo profissional. Assim, pensamos em criar uma plataforma que fornece professores e treinadores de vários tipos de jogos para novatos que querem ser grandes profissionais, que possuem interesse em crescerem no mundo dos games.
+
+2 - O que o app fornecerá?
+  - Espaço para comunicação com treinadores;
+  - Área para anúncios de treinadores;
+
+3 - Como funcionará o app?
+
+O ESC GAMES fornece um espaço para facilitar o acesso de jogadores a se comunicarem com treinadores de diversos jogos, onde o aplicativo dará acesso a tabela de valores de cada treinador com a quantidade de tempo de cada treino (cada profissional terá a possibilidade de fornecer o seu valor para seu serviço, conforme suas estatísticas em jogo e sua opinião sobre suas próprias aulas).
+
+4 - Sistema de avaliação de aulas/treinos:
+
+Os jogadores/alunos, usuários finais do nosso app, poderão avaliar os treinadores conforme as aulas pagas, assim como os treinadores podem avaliar seus alunos. Logo, os treinadores com melhores qualificações serão destacados na plataforma, assim facilitando o acesso de bons treinadores para novos alunos da plataforma, além de fornecer mais alunos aos treinadores com boas qualificações.
