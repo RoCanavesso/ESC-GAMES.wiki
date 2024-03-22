@@ -28,8 +28,8 @@
 ![image](https://github.com/RoCanavesso/ESC-GAMES/assets/99855775/914b50bd-9ee8-4185-a4b4-1cf7d2e6b13c)
 ![image](https://github.com/RoCanavesso/ESC-GAMES/assets/99855775/74fdfea2-c1e4-4cbb-98d6-adaa247e6e3b)
 
-## Tela de avaliação de um treinador feito por um aluno (criado por Giovanne)
+## Tela de avaliação de um aluno para um treinador (criado por Giovanne)
 ![image](https://github.com/RoCanavesso/ESC-GAMES/assets/99855775/33539817-7c24-481d-86a8-23a5ca93f8a7)
 
-## Tela de avaliação de um aluno feito por um treinador (criado por Giovanne)
+## Tela de avaliação de um treinador para um aluno (criado por Giovanne)
 ![image](https://github.com/RoCanavesso/ESC-GAMES/assets/99855775/ec4aa126-a471-44ff-a6fd-eb290dc35698)
