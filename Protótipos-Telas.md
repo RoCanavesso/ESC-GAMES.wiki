@@ -1,5 +1,3 @@
-# Protótipos de telas do ESC-Games
-
 ## Tela de Login
 ![image](https://github.com/RoCanavesso/ESC-GAMES/assets/99855775/64ec7e05-76db-4329-bde0-abb1e672e42d)
 
@@ -14,6 +12,9 @@
 
 ## Homepage (aonde já mostram os anúncios)
 ![image](https://github.com/RoCanavesso/ESC-GAMES/assets/99855775/9d84c88b-6b1b-491b-94ec-297dedc88700)
+
+## Tela de anúncios pendentes, em andamento e publicados
+![image](https://github.com/RoCanavesso/ESC-GAMES/assets/99855775/23536af3-cf50-448f-acf2-f8b69849dcca)
 
 ## Tela de negociação (na visão de uma conta de treinador)
 ![image](https://github.com/RoCanavesso/ESC-GAMES/assets/99855775/4dacac75-1994-4f0b-b115-54f377e363fd)
