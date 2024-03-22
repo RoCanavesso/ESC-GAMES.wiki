@@ -13,6 +13,10 @@
 ## Homepage (aonde já mostram os anúncios, criado por Lucas Antunes)
 ![image](https://github.com/RoCanavesso/ESC-GAMES/assets/99855775/9d84c88b-6b1b-491b-94ec-297dedc88700)
 
+## Tela de criação de anúncio(criado por Diego Jardim)
+![image](https://github.com/RoCanavesso/ESC-GAMES/assets/99855775/b169354d-f982-435b-9fd3-156926f35635)
+
+
 ## Tela de anúncios pendentes, em andamento e publicados (criado por Lucas Antunes)
 ![image](https://github.com/RoCanavesso/ESC-GAMES/assets/99855775/23536af3-cf50-448f-acf2-f8b69849dcca)
 
