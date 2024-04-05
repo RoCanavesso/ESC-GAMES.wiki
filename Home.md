@@ -1,4 +1,4 @@
-# ESC-GAMES
+# O que é ESC-GAMES?
 
 ![image](https://github.com/RoCanavesso/ESC-GAMES/assets/99855775/c4251e1a-fad6-428e-b38d-ffb9ecb0cb3c)
 
