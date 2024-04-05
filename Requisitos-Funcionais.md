@@ -1,4 +1,4 @@
-**Funcionais:
+# Funcionais:
 
 - Tela de cadastro: no cadastro, o sistema deve fornecer espaço para o usuário inserir seu nome, email, senha e escolher entre ser treinador ou aluno. 
 
@@ -14,6 +14,6 @@
 
 - Tela de pagamento: O sistema deve disponibilizar a escolha da forma de pagamento para o aluno, também fornecer espaço para colocar as informações necessárias de pagamento;
 
-Tela de avaliação: O sistema deve fornecer espaço para avaliação dos alunos, treinadores e aulas.
+- Tela de avaliação: O sistema deve fornecer espaço para avaliação dos alunos, treinadores e aulas.
 
 
