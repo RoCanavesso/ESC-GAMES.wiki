@@ -17,3 +17,26 @@
 **rf8** = Tela de avaliação: O sistema deve fornecer espaço para avaliação dos alunos, treinadores e aulas.
 
 
+# Não-Funcionais:
+
+## Características da Qualidade:
+
+**rf1** = Acessibilidade: O sistema disponibilizará uma opção de modo daltônico.
+ 
+**rf2** = Tema: O sistema disponibilizará a personalização de tema.
+
+**rf3** = Perfil: O sistema disponibilizará a personalização de perfil.
+
+**rf4** = Idioma: O sistema disponibilizará a mudança de idioma do site.
+
+## Restrições Técnicas:
+
+**rf5** = O sistema utilizará as linguagens HTML, CSS e Javascript para criar a plataforma.
+
+**rf6** = O sistema utilizará o banco de dados MySQL.
+
+**rf7** = O sistema deve ser protegido contra acesso não autorizado.
+
+# Stakeholders:
+
+Os stakeholders são os clientes que irão exercer a função de treinador ou aluno.
