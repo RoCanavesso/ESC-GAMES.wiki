@@ -21,22 +21,25 @@
 
 ## Características da Qualidade:
 
-**rf1** = Acessibilidade: O sistema disponibilizará uma opção de modo daltônico.
+**rnf1** = Acessibilidade: O sistema disponibilizará uma opção de modo daltônico.
  
-**rf2** = Tema: O sistema disponibilizará a personalização de tema.
+**rnf2** = Segurança: O sistema deve ser protegido contra acesso não autorizado.
 
-**rf3** = Perfil: O sistema disponibilizará a personalização de perfil.
+**rnf3** = Disponibilidade: O sistema deve estar disponível quando necessário.
 
-**rf4** = Idioma: O sistema disponibilizará a mudança de idioma do site.
+**rnf4** = Atuação: O sistema deve ser capaz de lidar com o número necessário de usuários sem qualquer degradação no desempenho.
+
 
 ## Restrições Técnicas:
 
-**rf5** = O sistema utilizará as linguagens HTML, CSS e Javascript para criar a plataforma.
+**rnf5** = O sistema utilizará as linguagens HTML, CSS e Javascript para criar a plataforma.
 
-**rf6** = O sistema utilizará o banco de dados MySQL.
+**rnf6** = O sistema utilizará o banco de dados MySQL.
 
-**rf7** = O sistema deve ser protegido contra acesso não autorizado.
+**rnf7** = O sistema utilizará um servidor para hospedar o site, como o MongoDB.
 
 # Stakeholders:
 
-Os stakeholders são os clientes que irão exercer a função de treinador ou aluno.
+Treinador: O treinador será monetizado pelas aulas dadas.
+
+Aluno: O aluno ganhará experiência nos jogos escolhidos.
