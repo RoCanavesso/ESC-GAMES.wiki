@@ -1,5 +1,5 @@
 # Diagrama de Casos de Uso
-![eng_soft_cdu drawio (1)](https://github.com/RoCanavesso/ESC-GAMES/assets/99855775/edadc4b3-7977-4f1e-b3c2-72ef9c5b7d2e)
+![eng_soft_cdu drawio (2)](https://github.com/RoCanavesso/ESC-GAMES/assets/99855775/cc1a09a3-df2f-43a5-9554-1b30e4c86c5e)
 
 
 # Tabela de Rastreabilidade de Requisitos vs Casos de Uso
