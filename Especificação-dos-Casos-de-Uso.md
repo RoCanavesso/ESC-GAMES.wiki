@@ -44,7 +44,7 @@
 | Atores | Treinador e aluno  |
 | Pré-condição | O treinador cria um anúncio  |
 | Pós-condição | O treinador e o aluno irão negociar as aulas  |
-| Fluxo Principal | 1 - O treinador e o aluno entram no seu perfil criado na plataforma. <br> 2 - O treinador e o aluno abrem a página de visualização de anúncio. <br> 3 - Os anúncios pendentes, em andamento e publicados são disponibilizados ao treinador e ao aluno. | 
+| Fluxo Principal | 1 - O treinador e o aluno entram no seu perfil criado na plataforma <br> 2 - O treinador e o aluno abrem a página de visualização de anúncio <br> 3 - Os anúncios pendentes, em andamento e publicados são disponibilizados ao treinador e ao aluno | 
 | Fluxo Alternativo | Não tem fluxo alternativo  |
 | Fluxo Exceção | Não tem fluxo exceção  |
 
@@ -56,18 +56,31 @@
 | Atores | Treinador e aluno  |
 | Pré-condição | O aluno tem que achar um anúncio (no UC-04) de aula desejada  |
 | Pós-condição | Após negociar as aulas o aluno irá realizar o pagamento  |
-| Fluxo Principal | 1 - Aluno escolhe um anúncio. <br> 2 - Plataforma do ESC-GAMES cria um chat para que o aluno e o treinador possam negociar as aulas. <br> 3 - O aluno e o professor terão um ícone na página inicial de chat. <br> 4 - Ao clicarem no ícone aparecerá todos seus contatos. |
+| Fluxo Principal | 1 - Aluno escolhe um anúncio <br> 2 - Plataforma do ESC-GAMES cria um chat para que o aluno e o treinador possam negociar as aulas <br> 3 - O aluno e o professor terão um ícone na página inicial de chat <br> 4 - Ao clicarem no ícone aparecerá todos seus contatos |
 | Fluxo Alternativo | Não tem fluxo alternativo  |
 | Fluxo Exceção | Caso os clientes não entrem em acordo com a negociação da aula, a aula será cancelada  |
+
+# UC-06 Realizar pagamento 
+
+| Identificação  | UC-06 Realizar pagamento  |
+| ------------- | ------------- |
+| Função  | Aluno paga treinador para ter acesso as aulas  |
+| Atores | Aluno  |
+| Pré-condição | Aluno e treinador terem negociado o preço das aulas  |
+| Pós-condição | Não tem pós-condição  |
+| Fluxo Principal | 1 - Após a negociação da aula, o sistema disponibiliza a tela de pagamento para o aluno <br> 2 - O Aluno deverá escolher uma das 4 opções de pagamento (cartão de crédito/débito, pix ou boleto) |
+| Fluxo Alternativo | Não tem fluxo alternativo  |
+| Fluxo Exceção | Não tem fluxo exceção  |
+
 
 # UC-07 Avaliar 
 
 | Identificação  | UC-05 Avaliar  |
 | ------------- | ------------- |
-| Função  | O treinador e o aluno poderão avaliar a experiência que tiveram das aulas.  |
+| Função  | O treinador e o aluno poderão avaliar a experiência que tiveram das aulas  |
 | Atores | Treinador e aluno  |
-| Pré-condição | Não tem pós-condição.  |
+| Pré-condição | Não tem pós-condição  |
 | Pós-condição | Após negociar as aulas o aluno irá realizar o pagamento  |
-| Fluxo Principal | 1 - Após o pagamento, o sistema abrirá uma janela na tela do usuário (treinador e aluno) mostrando quantas estrelas de avaliação o usuário gostaria de dar. <br> 2 - Para o aluno mostrará as estrelas para avaliar o treinador e as aula. Para o treinador mostrará as estrelas para avaliar o aluno. <br> 3 - Os usuários (treinador e aluno) deverão preencher a quantidade de estrelas que gostariam de avaliar. <br> 4 - Após avaliar, o usuário deve clicar no botão de enviar avaliação. |
+| Fluxo Principal | 1 - Após o pagamento, o sistema abrirá uma janela na tela do usuário (treinador e aluno) mostrando quantas estrelas de avaliação o usuário gostaria de dar. <br> 2 - O aluno informa a qualidade da aula e do treinador, comentando e indicando a qualidade de ruim (1 estrela) a perfeito (4 estrelas) <br> 3 - O treinador informa a qualidade da aula e do treinador, comentando e indicando a qualidade de ruim (1 estrela) a perfeito (4 estrelas) <br> 4 - Após avaliar, o usuário deve clicar no botão de enviar avaliação |
 | Fluxo Alternativo | Não tem fluxo alternativo  |
 | Fluxo Exceção | Não tem fluxo exceção  |
