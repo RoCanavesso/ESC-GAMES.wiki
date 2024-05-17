@@ -70,12 +70,12 @@
 | Pós-condição | Não tem pós-condição  |
 | Fluxo Principal | 1 - Após a negociação da aula, o sistema disponibiliza a tela de pagamento para o aluno <br> 2 - O Aluno deverá escolher uma das 4 opções de pagamento (cartão de crédito/débito, pix ou boleto) |
 | Fluxo Alternativo | Não tem fluxo alternativo  |
-| Fluxo Exceção | Não tem fluxo exceção  |
+| Fluxo Exceção | 1 - O site mostra a aba de pagamento ao aluno <br> 2 - O aluno escolhe a forma de pagamento <br> 3 - O aluno não preenche o formulário de pagamento <br> 4 - O aluno clica no botão de realizar pagamento <br> 5 - O site informa um erro e avisa ao aluno que os dados de pagamento não foram inseridos no formulário |
 
 
 # UC-07 Avaliar 
 
-| Identificação  | UC-05 Avaliar  |
+| Identificação  | UC-07 Avaliar  |
 | ------------- | ------------- |
 | Função  | O treinador e o aluno poderão avaliar a experiência que tiveram das aulas  |
 | Atores | Treinador e aluno  |
