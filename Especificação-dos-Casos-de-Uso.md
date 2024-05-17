@@ -80,7 +80,7 @@
 | Função  | O treinador e o aluno poderão avaliar a experiência que tiveram das aulas  |
 | Atores | Treinador e aluno  |
 | Pré-condição | Não tem pós-condição  |
-| Pós-condição | Após negociar as aulas o aluno irá realizar o pagamento  |
-| Fluxo Principal | 1 - Após o pagamento, o sistema abrirá uma janela na tela do usuário (treinador e aluno) mostrando quantas estrelas de avaliação o usuário gostaria de dar. <br> 2 - O aluno informa a qualidade da aula e do treinador, comentando e indicando a qualidade de ruim (1 estrela) a perfeito (4 estrelas) <br> 3 - O treinador informa a qualidade da aula e do treinador, comentando e indicando a qualidade de ruim (1 estrela) a perfeito (4 estrelas) <br> 4 - Após avaliar, o usuário deve clicar no botão de enviar avaliação |
+| Pós-condição | Após término das aulas, usuários farão as avaliações  |
+| Fluxo Principal | 1 - Após o o final das aulas, o sistema abrirá uma janela na tela do usuário (treinador e aluno) mostrando quantas estrelas de avaliação o usuário gostaria de dar. <br> 2 - O aluno informa a qualidade da aula e do treinador, comentando e indicando a qualidade de ruim (1 estrela) a perfeito (4 estrelas) <br> 3 - O treinador informa a qualidade da aula e comportamento do aluno, comentando e indicando a qualidade de ruim (1 estrela) a perfeito (4 estrelas) <br> 4 - Após avaliar, o usuário deve clicar no botão de enviar avaliação |
 | Fluxo Alternativo | Não tem fluxo alternativo  |
 | Fluxo Exceção | Não tem fluxo exceção  |
